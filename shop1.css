@@ -1,0 +1,638 @@
+
+
+body{
+    width: 100%;
+    background-color: rgb(61, 51, 51);
+}
+
+#shop-header{
+    /* background-color: rgba(5, 15, 44, 0.7) ; 
+     background-image: url(./bg3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat; */
+
+    height: 85vh;
+    /* width: 100vw; */
+    display: flex;
+    justify-content: center;
+    position: relative;
+  
+    
+    
+    
+}
+
+
+#shop-header p{
+    margin-top: 30px;
+}
+
+
+video{
+    position: absolute;
+    z-index: -1;
+    object-fit: cover;
+    height: 110vh;
+    width: 100%;
+    
+  
+}
+
+#so{
+    position: relative;
+    left: 400px;
+    top: 230px;
+    line-height: 20px;
+    
+
+}
+
+/* 
+#shop-header #scroll{
+    align-items: center;
+    width: 60vw;
+    height: 100vh;
+    position: relative;
+    top: 38PX;
+    left: 80PX;
+    
+}
+
+#so{
+    position: relative;
+    top: 280px;
+    right: 70px;
+    line-height: 20px;
+} */
+
+#shop-header #so p{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+    color: rgb(168, 9, 9);
+}
+#shop-header #so h2{
+    color: rgb(8, 8, 8);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    font-size: 60px;
+}
+
+
+#gif img {
+    width: 100%;
+}
+
+
+#pro-details{
+    background-color: rgb(251, 251, 245);
+}
+
+
+
+
+/* mens */
+
+
+
+
+
+#mens{
+    height: 85vh;
+    width: 100%;
+    background-color: rgb(250, 233, 217);
+
+    flex-wrap: wrap;
+    /* background-image: linear-gradient(rgb(253, 245, 134),rgb(249, 98, 5)); */
+   
+}
+
+#maind{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    /* margin-top: 30px; */
+    position: relative;
+    top: 30px;
+    flex-wrap: wrap;
+    
+    
+
+}
+
+#mens h2{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+  
+    font-style: oblique;
+    font-size:40px;
+    border-bottom: 2px dashed black;
+    border-top: 2px dashed black;
+    background-color: #0A122A ;
+    color: orangered;
+    line-height: 70px;
+   
+   
+}
+
+
+
+
+#mens #mdress{
+    height: 70vh;
+    width: 300px;
+    /* background-color: blue; */
+    color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    flex-wrap: wrap;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+#mens #mdress #img1{
+
+    /* content: url(./mens/2.webp); */
+    background-image: url(./mens/1.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+   
+
+}
+
+
+#mens #mdress #img2{
+
+    background-image: url(./mens/2.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+
+}
+
+
+
+#mens #mdress #img3{
+
+    background-image: url(./mens/3.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+
+}
+
+
+#mens #mdress #img4{
+
+    background-image: url(./mens/4.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+
+}
+
+
+#mens #mdress #img5{
+
+    /* content: url(./mens/2.webp); */
+    background-image: url(./mens/5/5.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+   
+
+}
+
+
+#mens #mdress #img6{
+
+    /* content: url(./mens/2.webp); */
+    background-image: url(./mens/6/6.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+   
+
+}
+
+#mens #mdress #img7{
+
+    /* content: url(./mens/2.webp); */
+    background-image: url(./mens/7/7.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+   
+
+}
+
+#mens #mdress #img8{
+
+    /* content: url(./mens/2.webp); */
+    background-image: url(./mens/8/8.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+   
+
+}
+
+#mens #mdress #dinfo h4{
+    font-size: 15px;
+    width: 200px;
+    text-align: center;
+
+}
+
+#mens #mdress #dinfo h5{
+    font-size: 14px;
+    width: 200px;
+    text-align: center;
+}
+
+
+#mens #mdress #img1:hover{
+    
+    background-image: url(./mens/1.1.webp);
+    transition: 0.5s; 
+    z-index: 1;
+}
+
+#mens #mdress #img2:hover{
+    background-image: url(./mens/2.1.webp);
+    transition: 0.5s; 
+    z-index: 1;
+
+    
+}
+
+
+#mens #mdress #img3:hover{
+    background-image: url(./mens/3.1.webp);
+    transition: 0.5s; 
+    z-index: 1;
+
+}
+
+#mens #mdress #img4:hover{
+    background-image: url(./mens/4.1.webp);
+    transition: 0.5s; 
+    z-index: 1;
+
+}
+
+#mens #mdress #img5:hover{
+    background-image: url(./mens/5/5.1.webp);
+    transition: 0.5s; 
+    z-index: 1;  
+}
+
+
+#mens #mdress #img6:hover{
+    background-image: url(./mens/6/6.1.webp);
+    transition: 0.5s; 
+    z-index: 1;  
+}
+
+
+#mens #mdress #img7:hover{
+    background-image: url(./mens/7/7.1.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: 0.5s; 
+    z-index: 1;  
+}
+
+#mens #mdress #img8:hover{
+    background-image: url(./mens/8/8.1.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: 0.5s; 
+    z-index: 1;  
+}
+
+#mens #mdress .img button{
+    position: relative;
+    top: 406px;
+    width: 100%;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px 0px;
+    background-color: rgba(248, 238, 176, 0.7); 
+    z-index: -1;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+#mens a{
+    text-decoration: none;
+    cursor: context-menu;
+}
+
+
+
+
+
+
+
+/* womens */
+
+
+
+
+
+
+#womens{
+    height: 85vh;
+    width: 100%;
+    /* background-color: rgb(253, 244, 235); */
+    background-color: rgb(250, 233, 217);
+
+    /* background-image: linear-gradient(rgb(253, 245, 134),rgb(249, 98, 5)); */
+   
+}
+
+
+
+#womens #mdress{
+    height: 70vh;
+    width: 300px;
+    /* background-color: blue; */
+    color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    flex-wrap: wrap;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#womens h2{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    /* position: relative;
+    top: 20px; */
+    font-style: oblique;
+    font-size:40px;
+    border-bottom: 2px dashed black;
+    border-top: 2px dashed black;
+    background-color: #0A122A ;
+    color: orangered;
+    line-height: 70px;
+   
+   
+}
+
+.img{
+    border-radius: 30px;
+    box-shadow: 1px 1px 10px rgb(66, 59, 24);
+}
+
+#womens #mdress #img1{
+
+    /* content: url(./mens/2.webp); */
+    background-image: url(./womens/1.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+   
+
+}
+
+
+#womens #mdress #img2{
+
+    background-image: url(./womens/2.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+
+}
+
+
+
+#womens #mdress #img3{
+
+    background-image: url(./womens/3.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+
+}
+
+
+#womens #mdress #img4{
+
+    background-image: url(./womens/4.webp);
+    background-size: cover;
+    height: 450px;
+    width: 400px;
+
+}
+
+#womens #mdress #dinfo h4{
+    font-size: 15px;
+    width: 200px;
+    text-align: center;
+
+}
+
+#womens #mdress #dinfo h5{
+    font-size: 14px;
+    width: 200px;
+    text-align: center;
+}
+
+
+#womens #mdress #img1:hover{
+    
+    background-image: url(./womens/1.1.webp);
+    transition: 0.5s; 
+    z-index: 1;
+
+}
+
+#womens #mdress #img2:hover{
+    background-image: url(./womens/2.1.webp);
+    transition: 0.5s; 
+    z-index: 1;
+
+    
+}
+
+
+#womens #mdress #img3:hover{
+    background-image: url(./womens/3.1.webp);
+    transition: 0.5s; 
+    z-index: 1;
+
+}
+
+#womens #mdress #img4:hover{
+    background-image: url(./womens/4.1.webp);
+    transition: 0.5s; 
+    z-index: 1;
+
+}
+
+
+#womens #mdress .img button{
+    position: relative;
+    top: 405px;
+    width: 100%;
+    border: none;
+    padding: 10px 0px;
+    background-color: rgba(248, 237, 177, 0.7); 
+    z-index: -1;
+    transition: 0.5s;
+    font-weight: 600;
+    cursor: pointer;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+#mens button{
+    margin-top: 0px;
+  }
+
+  #womens button{
+    margin-top: 0px;
+  }
+
+
+
+
+  #womens a{
+    text-decoration: none;
+    cursor: context-menu;
+}
+
+
+
+
+  /* blog */
+
+
+
+  #shop-header #sa{
+   align-items: center;
+   /* display: flex; */
+   justify-content: center;
+   color: white;
+   font-size: 60px;
+   line-height: 35px;
+   position: relative;
+   top: 270px;
+ 
+    
+  }
+
+  #shop-header #sa h2{
+    color: burlywood;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:788px){
+    #shop-media {
+       display: flex;
+       align-items: center;
+       justify-content: center;
+      
+       
+       
+    }
+
+    #so{
+        
+        position: relative;
+        left: 200px;
+        
+
+    }
+
+    #shop-header #so h2{
+        font-size: 40px;
+    }
+    #shop-header #so p{
+        font-size: 25px;
+    }
+
+
+
+    #mens{
+        height: 160vh;
+        
+    }
+    #mens button{
+        height: 46px;
+    }
+
+    #gif img{
+        height: 38vh;
+        /* width: 100vw; */
+    }
+
+    #womens{
+        height: 160vh;
+    }
+    #womens button{
+       
+        
+        height: 46px;
+       
+      }
+
+
+
+   
+
+
+}
+
+
+
+
+
+#lg-bag i{
+    /* color: red; */
+    
+    transition: transform 0.3s ease;
+}
+
+
+#lg-bag i.kiru {
+    
+    animation-name: kiran;
+    animation-duration: 0.3s;
+
+}
+
+
+@keyframes kiran {
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.5);
+        color: orange;
+    }
+    
+}

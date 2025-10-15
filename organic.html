@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organic Foods</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #f8f9f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 1100px;
+      width: 100%;
+      background: #fff;
+      border-radius: 12px;
+      display: flex;
+      padding: 40px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    .text {
+      flex: 1;
+    }
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #2c5e2e;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 48px;
+      color: #1d3b20;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+    h1 span {
+      color: #2c5e2e;
+    }
+    p {
+      color: #555;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+    .buttons {
+      margin-bottom: 30px;
+    }
+    .btn {
+      padding: 12px 24px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      margin-right: 12px;
+    }
+    .btn-shop {
+      background: #2c5e2e;
+      color: #fff;
+    }
+    .btn-join {
+      background: #eee;
+      color: #333;
+      border: 1px solid #ccc;
+    }
+    .stats {
+      display: flex;
+      gap: 30px;
+      margin-top: 20px;
+    }
+    .stat h2 {
+      font-size: 22px;
+      color: #1d3b20;
+    }
+    .stat p {
+      font-size: 14px;
+      color: #555;
+      margin: 0;
+    }
+    .image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+    .image img {
+      max-width: 90%;
+      border-radius: 10px;
+    }
+    .badge {
+      position: absolute;
+      bottom: 20px;
+      background: #fff;
+      padding: 10px 20px;
+      border-radius: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .badge.second {
+      left: 150px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="text">
+      <div class="logo">Organic</div>
+      <h1>Organic Foods at <br><span>your Doorsteps</span></h1>
+      <p>Fresh, local & sustainably grown – delivered right to your door. Choose weekly boxes, single items or curated bundles from trusted growers.</p>
+      <div class="buttons">
+        <button class="btn btn-shop">Shop Now</button>
+        <button class="btn btn-join">Join Now</button>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <h2>14k+</h2>
+          <p>Product SKUs</p>
+        </div>
+        <div class="stat">
+          <h2>50k+</h2>
+          <p>Happy Customers</p>
+        </div>
+        <div class="stat">
+          <h2>10+</h2>
+          <p>Years Growing</p>
+        </div>
+      </div>
+    </div>
+    <div class="image">
+      <img src="organic.jpg" alt="Vegetables Basket">
+      <div class="badge">100% Organic</div>
+      <div class="badge second">Free Delivery 50km+</div>
+    </div>
+  </div>
+</body>
+</html>

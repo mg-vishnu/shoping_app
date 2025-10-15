@@ -1,0 +1,179 @@
+/* Base styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #74ebd5, #9face6);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contain {
+    background-color: #fff;
+    width: 850px;
+    max-width: 100%;
+    min-height: 500px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    display: flex;
+}
+
+/* Forms */
+.form, .formcont {
+    width: 50%;
+    padding: 60px 40px;
+    position: absolute;
+    top: 0;
+    height: 100%;
+    transition: all 0.6s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #ffffff;
+}
+
+.formcont {
+    left: 0;
+    z-index: 2;
+}
+
+.form {
+    left: 0;
+    opacity: 0;
+    z-index: 1;
+}
+
+.contain.right-panel-active .form {
+    transform: translateX(100%);
+    opacity: 1;
+    z-index: 5;
+}
+
+.contain.right-panel-active .formcont {
+    transform: translateX(100%);
+    opacity: 0;
+    z-index: 1;
+}
+
+/* Inputs */
+input {
+    margin: 8px 0;
+    padding: 12px;
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Buttons */
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    background-color: #6c63ff;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #574b90;
+}
+
+button.ghost {
+    background-color: transparent;
+    border: 2px solid #fff;
+}
+
+/* Social icons */
+.social {
+    margin: 20px 0;
+}
+
+.social i {
+    font-size: 20px;
+    margin: 0 10px;
+    cursor: pointer;
+    color: #555;
+    transition: 0.3s;
+}
+
+.social i:hover {
+    color: #6c63ff;
+}
+
+/* Overlay container */
+.overlay {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 50%;
+    right: 0;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: #fff;
+    z-index: 3;
+    transition: transform 0.6s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 30px;
+}
+
+.contain.right-panel-active .overlay {
+    transform: translateX(-100%);
+}
+
+/* Overlay panels (messages) */
+.opl, .opr {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.opl {
+    display: none;
+}
+
+.contain.right-panel-active .opl {
+    display: flex;
+}
+
+.contain.right-panel-active .opr {
+    display: none;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+span, p {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+a {
+    color: #6c63ff;
+    text-decoration: none;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
